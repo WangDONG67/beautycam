@@ -133,3 +133,4 @@ chmod +x gradlew          # Windows 跳过
 
 - 本项目使用的 OpenCV（Apache-2.0）与 MediaPipe（Apache-2.0）均为开源许可，可商用需自行确认。
 - 图片处理完全本地进行，不上传、不联网，无隐私合规风险。
+test 
